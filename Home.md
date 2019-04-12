@@ -5,6 +5,6 @@ I wanted to design an application that gave a basic encrypted chat message funct
 The application should have a feel of any common Instant Messenger (IM). This means that once you start the application you have to sign in (login) using a unique username and password. Unique meaning that no two users can have the same username. Once logged in the application will then load a new view called the MainChat where the user can send instant messages or share files to a user securely. Secure is a relative term as it could be secure at time of inception but may become less secure as time goes on with new technology and exploits become available towards the original version. Therefore Secure in this context means that if you view the data-bus of what’s being sent it will be extremely difficult in trying to figure out what is being sent, since the snooper should only see cipher text and should be extremely difficult to regenerate what was originally sent whether a message or file.
 This app should be created in sections, the User Interface (UI), Business Model (Advanced Features), a Testing phase, and lastly a Deployment phase. The design of this application should first be written using Java for Cross Platform interoperability
 
-
+Still Currently Under Development.....a slow development process.
 
 
